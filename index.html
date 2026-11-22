@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Çalışma Alanım</title>
     <link rel="stylesheet" href="css/stil.css">
+    <script src="js/uygulama.js" defer></script>
+    <script src="js/uygulama.js" defer></script>
 </head>
 <body>
     <header>
@@ -14,13 +16,11 @@
                 <ul>
                     <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
                     <li><a href="gorevler.html">Görevler</a></li>
-                    <li><a href="gorev-ekle.html">Görev +</a></li>
                     <li><a href="ders-notu.html">Notlar</a></li>
-                    <li><a href="ders-notu-ekle.html">Not +</a></li>
                     <li><a href="flashcard-pratik.html">Kartlar</a></li>
-                    <li><a href="flashcard-ekle.html">Kart +</a></li>
                 </ul>
             </nav>
+            <button id="tema">Karanlık</button>
         </div>
     </header>
     <main class="container">
@@ -33,7 +33,17 @@
             </ul>
         </section>
 
-        
+        <section class="kart">
+            <h2>Günlük Pomodoro Sayacı</h2>
+            <div class="sayac-alani">
+                <button id="azalt">-</button>
+                <span id="pomodoroSayi">0</span>
+                <button id="artir">+</button>
+                <button id="sifirla">Sıfırla</button>
+            </div>
+            <p id="pomodoroDurum">Henüz oturum tamamlanmadı.</p>
+        </section>
+
         <section class="kart">
             <h2>Haftalık İstatistik (Özet)</h2>
             
@@ -43,7 +53,7 @@
                     <span>%50 (7/14 Görev)</span>
                 </div>
                 <div class="progress-arkaplan">
-                    <div class="progress-dolu" style="width: 75%;"></div>
+                    <div class="progress-dolu" style="width: 50%;"></div>
                 </div>
             </div>
 

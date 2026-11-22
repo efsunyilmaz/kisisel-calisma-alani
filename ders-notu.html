@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ders Notları</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/uygulama.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-icerik">
+            <h1>Kişisel Çalışma Alanı</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="gorevler.html">Görevler</a></li>
+                    <li><a href="ders-notu.html" class="aktif">Notlar</a></li>
+                    <li><a href="flashcard-pratik.html">Kartlar</a></li>
+                </ul>
+            </nav>
+            <button id="tema">Karanlık</button>
+        </div>
+    </header>
+    <main class="container">
+        <div class="kart">
+            <div class="kart-baslik-alani">
+                <h2>Kayıtlı Ders Notlarım</h2>
+                <a href="ders-notu-ekle.html" class="ekle-butonu">+ Yeni Not Ekle</a>
+            </div>
+            <article>
+                <h3>Sayısal Mantık Tasarımı - Karnaugh Haritası</h3>
+                <p><strong>Konu:</strong> Boole İfadelerinin Sadeleştirilmesi</p>
+                <p>Karnaugh haritaları (K-Map), doğruluk tablolarını görselleştirerek mantıksal fonksiyonları en az kapı sayısına indirgemek için kullanılır. 2'li, 4'lü ve 8'li gruplamalar yapılırken Gray kodu sırası (00, 01, 11, 10) dikkate alınmalıdır.</p>
+            </article>
+            <hr style="border: 0; border-top: 1px solid var(--kenar); margin: 20px 0;">
+
+            <article>
+                <h3>Veri Yapıları - Doubly Linked List</h3>
+                <p><strong>Konu:</strong> Bellek Yönetimi ve Yapılar</p>
+                <p>Node *tail = new_node -> prev;</p>
+            </article>
+            <hr style="border: 0; border-top: 1px solid var(--kenar); margin: 20px 0;">
+
+            <article>
+                <h3>Ağ Tabanlı Programlama</h3>
+                <p><strong>Konu:</strong> Sayfa Yerleşimi ve Hizalama</p>
+                <p>Display flex ile kapsayıcı eleman içindeki öğeleri kolayca hizalayabiliriz. `justify-content` ana eksende hizalama sağlarken, `align-items` çapraz eksende hizalamayı kontrol eder.</p>
+            </article>
+        </div>
+    </main>
+    <footer>
+        Disiplin > Motivasyon
+    </footer>
+</body>
+</html>

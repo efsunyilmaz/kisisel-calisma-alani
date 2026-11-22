@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Görevler</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/uygulama.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-icerik">
+            <h1>Kişisel Çalışma Alanı</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="gorevler.html" class="aktif">Görevler</a></li>
+                    <li><a href="ders-notu.html">Notlar</a></li>
+                    <li><a href="flashcard-pratik.html">Kartlar</a></li>
+                </ul>
+            </nav>
+            <button id="tema">Karanlık</button>
+        </div>
+    </header>
+    <main class="container">
+        <div class="kart">
+            <div class="kart-baslik-alani">
+                <h2>Görev Listesi</h2>
+                <a href="gorev-ekle.html" class="ekle-butonu">+ Yeni Görev Ekle</a>
+            </div>
+            <table>
+                <caption>Aktif Çalışma Planı</caption>
+                <thead>
+                    <tr>
+                        <th>Ders</th>
+                        <th>Görev Başlığı</th>
+                        <th>Odaklanma Süresi</th>
+                        <th>Tür</th>
+                        <th>Not</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ağ Tabanlı Programlama</td>
+                        <td>Drive'a 5 dakikalık video yükle</td>
+                        <td>2 Pomodoro</td>
+                        <td>Ödev</td>
+                        <td>Haftalık kod anlatımı yapılacak.</td>
+                    </tr>
+                    <tr>
+                        <td>Veri Yapıları</td>
+                        <td>Bağlı Liste (Linked List) alıştırmaları</td>
+                        <td>3 Pomodoro</td>
+                        <td>Kişisel Çalışma</td>
+                        <td>Doubly Linked List incele.</td>
+                    </tr>
+                    <tr>
+                        <td>Sayısal Mantık Tasarımı</td>
+                        <td>Karnaugh Haritası indirgeme soruları</td>
+                        <td>2 Pomodoro</td>
+                        <td>Vize Hazırlık</td>
+                        <td>Vize için not çıkarılacak.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer>
+        Başlamak bitirmenin yarısıdır.
+    </footer>
+</body>
+</html>

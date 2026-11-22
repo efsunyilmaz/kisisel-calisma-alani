@@ -262,3 +262,175 @@ footer {
     color: white;
     transform: rotateY(180deg);
 }
+.ekle-butonu {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid var(--ana-renk);
+    border-radius: 8px;
+    color: var(--ana-renk);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.ekle-butonu:hover {
+    background-color: var(--ana-renk);
+    color: white;
+}
+.kart-baslik-alani {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--kenar);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.kart-baslik-alani h2 {
+    margin: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+
+
+
+
+@media (max-width: 900px) {
+    .header-icerik {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        padding: 25px 0;
+    }
+
+    section, .kart {
+        padding: 22px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    header h1 {
+        font-size: 1.2rem;
+        white-space: normal;
+        text-align: center;
+    }
+
+    main {
+        padding: 15px 0;
+    }
+
+    section, .kart {
+        padding: 16px;
+        margin-bottom: 16px;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+
+    .kart-baslik-alani {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .ekle-butonu {
+        text-align: center;
+    }
+
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+
+    .flashcard {
+        max-width: 100%;
+    }
+}
+
+/* Pomodoro sayacı */
+.sayac-alani {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+#pomodoroSayi {
+    font-size: 24px;
+    font-weight: bold;
+    min-width: 30px;
+    text-align: center;
+}
+
+/* Karanlık mod */
+body.karanlik {
+    background-color: #111827;
+    color: #e5e7eb;
+    --kenar: #374151;
+}
+
+body.karanlik header {
+    background-color: #0b1324;
+}
+
+body.karanlik .kart,
+body.karanlik section {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    border-color: #374151;
+}
+
+body.karanlik input,
+body.karanlik textarea,
+body.karanlik select {
+    background-color: #111827;
+    color: #e5e7eb;
+    border-color: #374151;
+}
+
+body.karanlik table,
+body.karanlik th,
+body.karanlik td {
+    border-color: #374151;
+}
+
+body.karanlik footer {
+    color: #9ca3af;
+}
+.sayac-alani button { width: auto; padding: 8px 16px; }
+/* Karanlık mod butonu */
+#tema {
+    width: auto;
+    padding: 6px 14px;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Sayaç butonları */
+.sayac-alani button {
+    width: auto;
+    padding: 8px 16px;
+    margin: 0;
+}
