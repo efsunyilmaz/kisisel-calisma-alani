@@ -230,7 +230,8 @@ footer {
     cursor: pointer;
 }
 
-.flashcard:hover .flashcard-inner {
+.flashcard:hover .flashcard-inner,
+.flashcard.cevrildi .flashcard-inner {
     transform: rotateY(180deg);
 }
 .flashcard-front, .flashcard-back {
@@ -433,4 +434,20 @@ body.karanlik footer {
     width: auto;
     padding: 8px 16px;
     margin: 0;
+}
+
+/* Tamamlanan görev satırı ve tablo butonu */
+tr.tamamlandi td {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.durum-btn {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+body.karanlik tr:hover {
+    background-color: #374151;
 }

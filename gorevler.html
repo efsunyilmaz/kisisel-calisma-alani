@@ -28,6 +28,7 @@
                 <h2>Görev Listesi</h2>
                 <a href="gorev-ekle.html" class="ekle-butonu">+ Yeni Görev Ekle</a>
             </div>
+            <p id="gorevDurum">3 görevden 0 tanesi tamamlandı.</p>
             <table>
                 <caption>Aktif Çalışma Planı</caption>
                 <thead>
@@ -37,29 +38,33 @@
                         <th>Odaklanma Süresi</th>
                         <th>Tür</th>
                         <th>Not</th>
+                        <th>İşlem</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
+                    <tr id="satir1">
                         <td>Ağ Tabanlı Programlama</td>
                         <td>Drive'a 5 dakikalık video yükle</td>
                         <td>2 Pomodoro</td>
                         <td>Ödev</td>
                         <td>Haftalık kod anlatımı yapılacak.</td>
+                        <td><button id="btn1" class="durum-btn">Tamamla</button></td>
                     </tr>
-                    <tr>
+                    <tr id="satir2">
                         <td>Veri Yapıları</td>
                         <td>Bağlı Liste (Linked List) alıştırmaları</td>
                         <td>3 Pomodoro</td>
                         <td>Kişisel Çalışma</td>
                         <td>Doubly Linked List incele.</td>
+                        <td><button id="btn2" class="durum-btn">Tamamla</button></td>
                     </tr>
-                    <tr>
+                    <tr id="satir3">
                         <td>Sayısal Mantık Tasarımı</td>
                         <td>Karnaugh Haritası indirgeme soruları</td>
                         <td>2 Pomodoro</td>
                         <td>Vize Hazırlık</td>
                         <td>Vize için not çıkarılacak.</td>
+                        <td><button id="btn3" class="durum-btn">Tamamla</button></td>
                     </tr>
                 </tbody>
             </table>
